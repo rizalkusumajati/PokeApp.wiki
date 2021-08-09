@@ -1,7 +1,7 @@
 Welcome to the PokeApp wiki!
 <br>![PokeAppMainMenu](https://i.im.ge/2021/08/09/5RivD.png)
-<br>![PokeAppDetailStat](https://i.im.ge/2021/08/09/5RjVq.png)![PokeAppDetailEvolve](https://i.im.ge/2021/08/09/5Rn8X.png)
-This application consists of 2 screens, Pokemon List and Pokemon Detail with 2 tabs
+<br>![PokeAppDetailStat](https://i.im.ge/2021/08/09/5RjVq.png)             ![PokeAppDetailEvolve](https://i.im.ge/2021/08/09/5Rn8X.png)
+<br>This application consists of 2 screens, Pokemon List and Pokemon Detail with 2 tabs
 <br>This application uses MVVM as the architecture pattern. Here are the details of the tech used :
 
 1. Kotlin (Flow & Coroutines also)
