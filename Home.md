@@ -1,6 +1,8 @@
 Welcome to the PokeApp wiki!
+## MainMenu
 <br>![PokeAppMainMenu](https://i.im.ge/2021/08/09/5RivD.png)
-<br>![PokeAppDetailStat](https://i.im.ge/2021/08/09/5RjVq.png)<span style="display:inline-block; width: 200px;"></span>![PokeAppDetailEvolve](https://i.im.ge/2021/08/09/5Rn8X.png)
+## Detail
+<br>![PokeAppDetailStat](https://i.im.ge/2021/08/09/5RjVq.png)![PokeAppDetailEvolve](https://i.im.ge/2021/08/09/5Rn8X.png)
 <br>This application consists of 2 screens, Pokemon List and Pokemon Detail with 2 tabs
 <br>This application uses MVVM as the architecture pattern. Here are the details of the tech used :
 
