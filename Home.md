@@ -15,7 +15,7 @@ Welcome to the PokeApp wiki!
 7. Glide
 8. Unit test
 
-###Project Structure
+### Project Structure
 For Clean Architecture, this project is divided into 3 layers : data, domain and presentation
 <br>![PokeAppStructure](https://i.im.ge/2021/08/09/5RGIh.png)
 
